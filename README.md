@@ -342,7 +342,7 @@ While the primary development repository is private, **we welcome collaboration*
 - 📚 Educational purposes
 - 🏢 Enterprise evaluation
 
-**To request access**: Open a GitHub issue or contact us at [add your contact method]. We review requests promptly and grant access to genuine contributors and interested parties.
+**To request access**: Open a GitHub issue or contact us. We review requests promptly and grant access to genuine contributors and interested parties.
 
 ### License
 
